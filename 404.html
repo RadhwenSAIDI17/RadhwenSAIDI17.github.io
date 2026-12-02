@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tahaddi — rejoins la partie</title>
-<meta name="description" content="Tes amis t'attendent sur Tahaddi, le jeu de société entre amis. Installe l'appli et entre le code de la partie.">
+<title>Ta7addi — rejoins la partie</title>
+<meta name="description" content="Tes amis t'attendent sur Ta7addi, le jeu de société entre amis. Installe l'appli et entre le code de la partie.">
 <!-- iPhone : la bannière officielle d'Apple « Obtenir / Ouvrir » ; si l'appli est installée, elle s'ouvre sur cette partie -->
 <meta name="apple-itunes-app" content="app-id=6839650430, app-argument=https://radhwensaidi17.github.io/s/">
 <meta name="theme-color" content="#F7F5FF">
@@ -43,14 +43,14 @@
 <main>
   <section class="card">
     <img class="logo" src="/icon.svg" alt="" width="84" height="84">
-    <h1 id="title">Tes amis t’attendent sur Tahaddi</h1>
+    <h1 id="title">Tes amis t’attendent sur Ta7addi</h1>
     <p class="lead" id="lead">Installe l’appli, puis entre ce code pour rejoindre la partie :</p>
     <div class="code" id="code" aria-live="polite">— — — —</div>
     <div class="row">
       <button class="btn btn-soft" id="copy" type="button">Copier le code</button>
     </div>
-    <a class="btn btn-main" id="store-ios" href="https://apps.apple.com/app/id6839650430" hidden>Installer Tahaddi</a>
-    <a class="btn btn-main" id="store-android" href="https://play.google.com/store/apps/details?id=app.tahaddi.jeu" hidden>Installer Tahaddi</a>
+    <a class="btn btn-main" id="store-ios" href="https://apps.apple.com/app/id6839650430" hidden>Installer Ta7addi</a>
+    <a class="btn btn-main" id="store-android" href="https://play.google.com/store/apps/details?id=app.tahaddi.jeu" hidden>Installer Ta7addi</a>
     <div class="row" id="store-both" hidden>
       <a class="btn btn-main" href="https://apps.apple.com/app/id6839650430">App Store</a>
       <a class="btn btn-main" href="https://play.google.com/store/apps/details?id=app.tahaddi.jeu">Google Play</a>
@@ -58,7 +58,7 @@
     <a class="btn btn-soft" id="open-android" href="#" hidden>Déjà installée ? Ouvrir l’appli</a>
   </section>
   <ol class="steps" id="steps">
-    <li><span class="n">1</span><span id="s1">Installe <b>Tahaddi</b> (gratuit, sans compte, sans pub).</span></li>
+    <li><span class="n">1</span><span id="s1">Installe <b>Ta7addi</b> (gratuit, sans compte, sans pub).</span></li>
     <li><span class="n">2</span><span id="s2">Ouvre l’appli et touche <b>«&nbsp;Rejoindre une partie&nbsp;»</b>.</span></li>
     <li><span class="n">3</span><span id="s3">Entre le code : tu es dans la partie !</span></li>
   </ol>
@@ -68,9 +68,9 @@
   // Les identifiants des fiches App Store et Google Play sont posés par scripts/build-site.ts (voir docs/MISE-EN-PROD.md).
   var APP_ID = 'app.tahaddi.jeu';
   var T = {
-    fr: { title: "Tes amis t’attendent sur Tahaddi", titleHost: "{n} t’invite sur Tahaddi", lead: "Installe l’appli, puis entre ce code pour rejoindre la partie :", copy: 'Copier le code', copied: 'Code copié ✓', install: 'Installer Tahaddi', open: "Déjà installée ? Ouvrir l’appli", s1: 'Installe <b>Tahaddi</b> (gratuit, sans compte, sans pub).', s2: "Ouvre l’appli et touche <b>«&nbsp;Rejoindre une partie&nbsp;»</b>.", s3: 'Entre le code : tu es dans la partie !', privacy: 'Confidentialité', help: 'Aide', bad: 'Ce lien ne contient pas de code de partie. Demande le code à tes amis.' },
+    fr: { title: "Tes amis t’attendent sur Ta7addi", titleHost: "{n} t’invite sur Ta7addi", lead: "Installe l’appli, puis entre ce code pour rejoindre la partie :", copy: 'Copier le code', copied: 'Code copié ✓', install: 'Installer Ta7addi', open: "Déjà installée ? Ouvrir l’appli", s1: 'Installe <b>Ta7addi</b> (gratuit, sans compte, sans pub).', s2: "Ouvre l’appli et touche <b>«&nbsp;Rejoindre une partie&nbsp;»</b>.", s3: 'Entre le code : tu es dans la partie !', privacy: 'Confidentialité', help: 'Aide', bad: 'Ce lien ne contient pas de code de partie. Demande le code à tes amis.' },
     ar: { title: 'أصدقاؤك ينتظرونك في تحدّي', titleHost: '{n} يدعوك إلى تحدّي', lead: 'ثبّت التطبيق ثم أدخل هذا الرمز للانضمام إلى اللعبة:', copy: 'نسخ الرمز', copied: 'تم نسخ الرمز ✓', install: 'ثبّت تحدّي', open: 'مثبّت مسبقًا؟ افتح التطبيق', s1: 'ثبّت <b>تحدّي</b> (مجاني، بلا حساب، بلا إعلانات).', s2: 'افتح التطبيق واضغط <b>«الانضمام إلى لعبة»</b>.', s3: 'أدخل الرمز: أنت في اللعبة!', privacy: 'الخصوصية', help: 'مساعدة', bad: 'هذا الرابط لا يحتوي على رمز لعبة. اطلب الرمز من أصدقائك.' },
-    en: { title: 'Your friends are waiting on Tahaddi', titleHost: '{n} invites you to Tahaddi', lead: 'Install the app, then enter this code to join the game:', copy: 'Copy the code', copied: 'Code copied ✓', install: 'Install Tahaddi', open: 'Already installed? Open the app', s1: 'Install <b>Tahaddi</b> (free, no account, no ads).', s2: 'Open the app and tap <b>“Join a game”</b>.', s3: 'Enter the code: you are in!', privacy: 'Privacy', help: 'Help', bad: 'This link has no game code. Ask your friends for the code.' },
+    en: { title: 'Your friends are waiting on Ta7addi', titleHost: '{n} invites you to Ta7addi', lead: 'Install the app, then enter this code to join the game:', copy: 'Copy the code', copied: 'Code copied ✓', install: 'Install Ta7addi', open: 'Already installed? Open the app', s1: 'Install <b>Ta7addi</b> (free, no account, no ads).', s2: 'Open the app and tap <b>“Join a game”</b>.', s3: 'Enter the code: you are in!', privacy: 'Privacy', help: 'Help', bad: 'This link has no game code. Ask your friends for the code.' },
   };
   var nav = (navigator.language || 'fr').slice(0, 2);
   var lang = T[nav] ? nav : 'fr';
