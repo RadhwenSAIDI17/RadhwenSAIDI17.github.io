@@ -1,6 +1,6 @@
 [
   {
     "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": { "namespace": "android_app", "package_name": "app.tahaddi.jeu", "sha256_cert_fingerprints": ["<SHA256>"] }
+    "target": { "namespace": "android_app", "package_name": "app.tahaddi.jeu", "sha256_cert_fingerprints": ["21:5C:DC:58:18:BE:3F:38:B1:AB:8D:D4:22:99:25:A4:34:53:2A:6B:A9:56:AB:BF:FD:5D:BE:61:07:A0:48:2A"] }
   }
 ]
